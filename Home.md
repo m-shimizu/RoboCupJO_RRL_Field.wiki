@@ -2,6 +2,3 @@
 
 ##RCJO2015RRL Screen Shot.
 
-![RCJO2015RRL_SS.png](img/RCJO2015RRL_SS.png)  
-
-
